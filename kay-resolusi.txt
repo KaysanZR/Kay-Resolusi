@@ -2,3 +2,5 @@ Kay Resolusi
 - Konsisten untuk belajar programming
 - Mencoba membuat program dari bahasa c++
 - Mencoba mengkombinasikan nya dengan bidang ilmu lain
+- Membuat games 2d
+- Kolaborasi dengan para sepuh
