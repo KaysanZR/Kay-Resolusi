@@ -1,0 +1,4 @@
+Kay Resolusi
+- Konsisten untuk belajar programming
+- Mencoba membuat program dari bahasa c++
+- Mencoba mengkombinasikan nya dengan bidang ilmu lain
